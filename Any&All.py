@@ -1,0 +1,6 @@
+NAME = "md"
+print(any([NAME]))
+
+PASSWORD = "123456789"
+EMAIL = "HASAN@GMAIL.COM"
+print(all([PASSWORD,EMAIL]))

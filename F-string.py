@@ -1,0 +1,4 @@
+NAME = "SAMIR"
+AGE = 23
+print("MY NAME IS "+NAME+"."+"AND MY AGE IS "+str(AGE))
+print(F"MY NAME IS {NAME}.AND MY AGE IS {AGE}")
